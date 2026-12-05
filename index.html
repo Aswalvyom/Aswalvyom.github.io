@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vyom Aswal Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+*,*::before,*::after{box-sizing:border-box}
+/* Layout: big name hero, then label column + content rows; one column on phones. Football-captain pitch green + AI. */
+:root{--bg:#f3f6f4;--fg:#12211b;--muted:#516159;--line:#cdd9d2;--card:#fff;--accent:#0b6b47;--hero:#0d3b2a;--onhero:#f1f8f4;--lime:#d4f26a;
+--display:'Barlow Condensed','Arial Narrow',sans-serif;--body:'Barlow',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1511;--fg:#e4eee8;--muted:#9db0a6;--line:#25382f;--card:#12201a;--accent:#7bd8ad;--hero:#123a2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1511;--fg:#e4eee8;--muted:#9db0a6;--line:#25382f;--card:#12201a;--accent:#7bd8ad;--hero:#123a2b;color-scheme:dark}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+.wrap{max-width:960px;margin:0 auto}
+.gut{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{background:var(--hero);color:var(--onhero);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+header .wrap{padding-block:24px 56px}
+nav{display:flex;flex-wrap:wrap;gap:20px;font-weight:500;margin-bottom:56px}
+a{color:var(--accent)} header a{color:var(--onhero)} a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+nav a{text-decoration:none}
+h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(4rem,15vw,9rem);text-transform:uppercase}
+h1 span{display:block;color:var(--lime)}
+header p{max-width:56ch;margin:20px 0 28px;font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns a{border:2px solid var(--lime);padding:8px 20px;text-decoration:none;font-weight:600}
+.btns a:first-child{background:var(--lime);color:#12211b}
+section .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;padding-block:52px;border-bottom:1px solid var(--line)}
+h2{font-size:2rem;text-transform:uppercase;color:var(--accent)}
+h3{font-size:1.7rem}
+.list{display:grid;gap:20px}
+article{background:var(--card);border:1px solid var(--line);padding:22px}
+article p{margin:10px 0 0}
+.meta{color:var(--muted);font-size:.95rem}
+dl{margin:0;display:grid;gap:18px} dt{font-weight:600} dd{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+dd span{border:1px solid var(--line);background:var(--card);padding:2px 12px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px}
+.row b{color:var(--accent);font-variant-numeric:tabular-nums}
+footer .wrap{padding-block:48px}
+footer p{margin:8px 0;overflow-wrap:anywhere}
+@media(max-width:640px){section .wrap{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr);gap:2px}nav{margin-bottom:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap gut">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<h1>Vyom <span>Aswal</span></h1>
+<p>Computer Science undergraduate specializing in Artificial Intelligence, and captain of the COER University football team. Based in Dehradun, Uttarakhand.</p>
+<div class="btns"><a href="#projects">See my projects</a><a href="https://github.com/Aswalvyom">GitHub</a><a href="https://www.linkedin.com/in/vyom-aswal-172a81288/">LinkedIn</a></div>
+</div></header>
+<main>
+<section id="about" class="gut"><div class="wrap"><h2>About</h2><div>I have a strong foundation in Data Structures &amp; Algorithms and full-stack development. I build web applications with React, Node.js and MongoDB, with hands-on experience in REST APIs, authentication systems and real-time features.</div></div></section>
+<section id="projects" class="gut"><div class="wrap"><h2>Projects</h2><div class="list">
+<article><h3>Medical Chatbot</h3><div class="meta">Python · NLP · Flask · NLTK · Scikit-learn</div>
+<p>An AI healthcare assistant that uses NLP and intent classification to analyze user symptoms, with 92% accuracy during testing.</p><p>Optimized data pipelines in the Flask backend cut response latency by 30%.</p></article>
+<article><h3>Speech Recognition System</h3><div class="meta">Python · SpeechRecognition API · PyAudio · OS</div>
+<p>A real-time speech-to-text engine that runs system commands by voice and stays reliable across varied noise levels.</p><p>Automated desktop workflows improved voice-controlled task efficiency by 25%.</p></article>
+<article><h3>Todo List Application</h3><div class="meta">JavaScript (ES6) · HTML5 · CSS3 · LocalStorage</div>
+<p>A task manager that saves data in the browser, so it needs no server round trips.</p><p>Mobile-first design with drag-and-drop prioritization and real-time filtering.</p></article>
+</div></div></section>
+<section id="skills" class="gut"><div class="wrap"><h2>Skills</h2><dl>
+<div><dt>Languages</dt><dd><span>Java</span><span>Python (NumPy, Pandas)</span><span>C++</span><span>C</span><span>SQL</span><span>JavaScript (ES6)</span><span>HTML/CSS</span></dd></div>
+<div><dt>Technologies and frameworks</dt><dd><span>React.js</span><span>Node.js</span><span>Express</span><span>RESTful APIs</span><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span></dd></div>
+<div><dt>Tools</dt><dd><span>Git</span><span>GitHub</span><span>VS Code</span><span>Linux (Ubuntu)</span><span>Windows</span><span>Android Studio</span></dd></div>
+<div><dt>Core competencies</dt><dd><span>Data Structures &amp; Algorithms</span><span>System Design</span><span>Full-Stack Development</span><span>UI/UX Design</span></dd></div>
+</dl></div></section>
+<section class="gut"><div class="wrap"><h2>Leadership</h2><article><h3>Football Team Captain</h3><div class="meta">COER University · 2023 – Present</div>
+<p>Captained a 22-member squad to a Top-3 finish in inter-college championships.</p><p>Coordinate daily between players and coaching staff, and mentor junior members on balancing studies and sport.</p></article></div></section>
+<section id="education" class="gut"><div class="wrap"><h2>Education</h2><div class="list">
+<div class="row"><b>2023 – 2027</b><div><strong>B.Tech in Computer Science and Engineering</strong><div class="meta">COER University, Roorkee</div></div></div>
+<div class="row"><b>2023</b><div><strong>Higher Secondary (Class XII)</strong><div class="meta">Chaitanya School, Gandhinagar</div></div></div>
+<div class="row"><b>2021</b><div><strong>Secondary (Class X)</strong><div class="meta">Omni Public School, Indore</div></div></div>
+</div></div></section>
+<section class="gut"><div class="wrap"><h2>Certification</h2><div><strong>Istudio Technical Certification</strong><div class="meta">Assessment in Software Development Life Cycle (SDLC) and clean coding practices.</div></div></div></section>
+</main>
+<footer id="contact" class="gut"><div class="wrap"><h2>Contact</h2>
+<p>Email: <a href="mailto:aswalvyom@gmail.com">aswalvyom@gmail.com</a></p>
+<p>GitHub: <a href="https://github.com/Aswalvyom">github.com/Aswalvyom</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/vyom-aswal-172a81288/">linkedin.com/in/vyom-aswal-172a81288</a></p>
+</div></footer>
+</body>
+</html>
